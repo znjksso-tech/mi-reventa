@@ -1,0 +1,18 @@
+{
+  "name": "Mi reventa: ventas y ganancias",
+  "short_name": "Mi reventa",
+  "description": "Control de productos, ventas, inventario y finanzas para tu negocio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f6",
+  "theme_color": "#2457f5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
